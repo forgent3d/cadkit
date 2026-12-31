@@ -1,0 +1,169 @@
+{
+ "cutouts/cable-slot.py": {
+  "plate": 15237.51,
+  "dock": 87577.03
+ },
+ "cutouts/port-cutout.py": 30708.01,
+ "cutouts/vent-grille.py": {
+  "slots-panel": 2164.49,
+  "hex-panel": 2599.32,
+  "round-panel": 2528.14
+ },
+ "enclosures/hinged-box.py": {
+  "base": 35061.83,
+  "lid": 24680.59
+ },
+ "enclosures/lip-lid-box.py": {
+  "box": 19767.02,
+  "lid": 6099.36
+ },
+ "enclosures/sliding-lid-box.py": {
+  "box": 18757.46,
+  "lid": 7297.5
+ },
+ "enclosures/snap-lid-box.py": {
+  "box": 15414.68,
+  "lid": 8102.31
+ },
+ "extrusions/corner-bracket.py": {
+  "rail": 25114.46,
+  "post": 20928.72,
+  "bracket": 4993.93,
+  "nut_rail": 217.1,
+  "nut_post": 217.1
+ },
+ "extrusions/extrusion.py": 25114.46,
+ "extrusions/t-nut.py": {
+  "rail": 8371.49,
+  "slide_nut": 188.31,
+  "drop_in_nut": 217.1
+ },
+ "extrusions/t-slot-nut-2020.py": {
+  "rail": 8088.57,
+  "tapped_nut": 344.06,
+  "nut_trap_nut": 315.1
+ },
+ "fasteners/heat-set-boss.py": {
+  "base": 5862.79,
+  "lid": 5345.52,
+  "inserts": 121.88
+ },
+ "fasteners/heat-set-insert-boss.py": {
+  "base": 14440.61,
+  "cover": 11274.73,
+  "inserts": 243.76
+ },
+ "fasteners/nut-trap.py": 8843.14,
+ "fasteners/printed-thread.py": {
+  "bolt": 4480.31,
+  "nut": 2229.98
+ },
+ "fasteners/screw-hole.py": 11659.11,
+ "fits/bearing-seat.py": {
+  "housing": 13726.05,
+  "bearing": 2206.75,
+  "axle": 833.28
+ },
+ "fits/magnet-pocket.py": {
+  "base": 9019.53,
+  "block": 4509.76,
+  "magnet": 84.82
+ },
+ "fits/magnet-pocket-mount.py": {
+  "plate": 6694.14,
+  "magnets": 169.64
+ },
+ "fits/pin-and-bore.py": {
+  "foot": 9819.86,
+  "base": 10272.99,
+  "arm": 8578.35
+ },
+ "gears/gear-pair.py": {
+  "base": 5310.03,
+  "pinion": 4504.69,
+  "wheel": 31952.81
+ },
+ "hinges/circular-hinge.py": 8273.77,
+ "hinges/flap-hinge.py": 7599.62,
+ "hinges/living-hinge-strip.py": 9108.67,
+ "hinges/pin-hinge.py": {
+  "panel_a": 2944.31,
+  "panel_b": 2944.31,
+  "pin": 317.97
+ },
+ "hinges/print-in-place-hinge.py": {
+  "panel_a": 3381.48,
+  "panel_b": 2834.8
+ },
+ "hinges/slatted-hinge.py": 4197.4,
+ "hinges/toothed-hinge.py": 9107.47,
+ "joints/ball-and-socket.py": {
+  "base": 10389.76,
+  "cup": 5891.86
+ },
+ "joints/dovetail-slide.py": {
+  "rail": 34920.0,
+  "carriage": 10799.04
+ },
+ "joints/dovetail-slide-joint.py": {
+  "rail": 24934.4,
+  "carriage": 4136.82
+ },
+ "joints/telescoping-slide.py": {
+  "cabinet": 144203.09,
+  "slider_right": 6131.98,
+  "slider_left": 6131.98,
+  "drawer": 73052.87
+ },
+ "mounts/pcb-standoffs.py": {
+  "plate": 20233.51,
+  "pcb": 7573.73
+ },
+ "quick-release/bayonet.py": {
+  "canister": 13745.94,
+  "cap": 9848.74
+ },
+ "quick-release/cam-lever.py": {
+  "base": 79491.06,
+  "part": 18909.47,
+  "plate": 1221.49,
+  "stud": 1566.85,
+  "lever": 6241.17,
+  "pin": 452.39
+ },
+ "quick-release/drop-slide-lock.py": {
+  "base": 64541.61,
+  "box": 84899.81
+ },
+ "quick-release/side-release-buckle.py": {
+  "female": 7980.33,
+  "male": 6128.01
+ },
+ "snaps/button-clasp.py": {
+  "box": 9329.21,
+  "block": 6987.69,
+  "block (as printed)": 6987.69
+ },
+ "snaps/cantilever-snap-fit.py": {
+  "base": 3040.33,
+  "cap": 7660.64
+ },
+ "snaps/four-way-snap.py": {
+  "block": 15855.3,
+  "tenon": 4390.98,
+  "tenon (as printed)": 4390.98
+ },
+ "snaps/snap-cap.py": {
+  "jar": 14055.3,
+  "cap": 4644.76
+ },
+ "snaps/snap-clip.py": {
+  "base": 3536.12,
+  "cover": 1833.12
+ },
+ "snaps/twin-leaf-snap.py": {
+  "box": 5372.19,
+  "block": 8523.99,
+  "block (as printed)": 8523.99
+ }
+}

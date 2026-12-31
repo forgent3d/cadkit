@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cadkit"
+version = "0.1.0"
+description = "Safe booleans and fillets, selectors, named bodies and joints, and printable components for build123d"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Forgent3D" }]
+keywords = ["cad", "build123d", "3d-printing", "parametric"]
+dependencies = ["build123d>=0.13"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://www.forgent3d.com"
+Source = "https://github.com/forgent3d/cadkit"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cadkit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,15 @@
+cadkit
+Copyright 2026 Forgent3D
+
+Some components take dimensions, proportions or formulas from published designs and guides. No code or files were
+copied from them. The names below belong to their owners, who have not endorsed this package.
+
+- bayonet: bayonet-lock-scad by CameronBrooks11 (MIT License),
+  https://github.com/CameronBrooks11/bayonet-lock-scad, itself a rewrite of xavierasx's "bayonet Lock Connector
+  library V2.1" (CC BY), https://www.thingiverse.com/thing:6536797
+- circular_hinge, toothed_hinge, slatted_hinge: Slant 3D's living-hinge video,
+  https://www.youtube.com/watch?v=TiEyFle6lTM
+- flap_hinge: Protolabs Network (Hubs), "How to design living hinges for 3D printing"
+- snap_clip, snap_cap, cantilever_snap: Bayer MaterialScience, "Snap-Fit Joints for Plastics - A Design Guide"
+- side_release_buckle: ITW Nexus "Classic SR" sales print 101-0150
+- cam_lever: Ganter GN 927.2 catalogue page
