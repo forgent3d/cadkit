@@ -8,7 +8,7 @@ Helpers for [build123d](https://github.com/gumyr/build123d): booleans and fillet
 pip install cadkit
 ```
 
-It needs Python 3.10 or newer and build123d 0.13 or newer.
+It needs Python 3.11 or newer and build123d 0.13 or newer.
 
 ## Run a Forgent3D model and export STEP
 
