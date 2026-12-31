@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "cadkit"
+name = "forgent3d-cadkit"
 version = "0.1.0"
 description = "Safe booleans and fillets, selectors, named bodies and joints, and printable components for build123d"
 readme = "README.md"
