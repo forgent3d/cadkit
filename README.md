@@ -42,7 +42,7 @@ If a cut misses the part or slices it in two, `safe_cut` stops and says so. If a
 
 ## Components
 
-Snap fits, hinges, buckles, threads, gears, bearing seats, magnet pockets, heat-set insert bosses, T-slot extrusions, lidded boxes and more. Each one has a working example in [`examples/`](examples).
+Snap fits, hinges, buckles, threads, gears, bearing seats, magnet pockets, heat-set insert bosses, T-slot extrusions, lidded boxes and more. Each one has a working example in [`examples/`](https://github.com/forgent3d/cadkit/tree/main/examples).
 
 Clearances are set for FDM printing. Print a small test piece before you rely on a fit.
 
@@ -60,4 +60,4 @@ Results can differ slightly from Forgent3D's, because stock build123d uses a dif
 
 ## Licence
 
-[Apache-2.0](LICENSE). The published designs and guides some components are based on are listed in [NOTICE](NOTICE).
+[Apache-2.0](https://github.com/forgent3d/cadkit/blob/main/LICENSE). The published designs and guides some components are based on are listed in [NOTICE](https://github.com/forgent3d/cadkit/blob/main/NOTICE).
